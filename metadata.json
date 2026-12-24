@@ -1,0 +1,6 @@
+{
+  "name": "SecBench Lab",
+  "description": "Interactive security engineering workbench and GitHub repo kit for an LLM guardrail harness, SSH/HTTP honeypot dashboard, and multi-source log threat hunter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
